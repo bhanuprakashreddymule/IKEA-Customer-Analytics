@@ -148,6 +148,11 @@ Data Visualisation · Business Intelligence · Data Storytelling
   Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
 - Project design and methodology adapted from an existing educational reference.
 
+## Processed Dataset Downloads
+
+- [Cleaned Retail Data (CSV)](https://github.com/bhanuprakashreddymule/IKEA-Customer-Analytics/releases/download/v1.0.0/RetailCleaned.csv)
+- [Power BI Dataset (Excel)](https://github.com/bhanuprakashreddymule/IKEA-Customer-Analytics/releases/download/v1.0.0/EcommerceDashboardData.xlsx)
+
 ## Disclaimer
 
 This is an educational portfolio project inspired by a fictional retail
